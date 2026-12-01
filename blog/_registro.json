@@ -458,5 +458,29 @@
       "licenca": "CC BY-SA 2.0",
       "origem": "https://commons.wikimedia.org/wiki/File:Ewe_and_lambs_in_shelter_-_geograph.org.uk_-_2947012.jpg"
     }
+  },
+  {
+    "slug": "ovelha-que-perde-la-sozinha",
+    "data": "2026-12-01",
+    "tipo": "curiosidade",
+    "titulo": "Ovelha que perde a lã sozinha: o que a Embrapa está testando",
+    "descricao": "Existe ovelha que perde a lã sozinha? Veja o que a Embrapa Pecuária Sul já descobriu sobre ovelhas que soltam a lã naturalmente.",
+    "palavraChave": "ovelha que perde a lã sozinha",
+    "fontes": [
+      {
+        "titulo": "Embrapa: Melhoramento genético impulsiona criação da “ovelha do futuro”",
+        "url": "https://www.embrapa.br/en/cop30/busca-de-noticias/-/noticia/103354293/melhoramento-genetico-impulsiona-criacao-da-ovelha-do-futuro"
+      },
+      {
+        "titulo": "Embrapa Pecuária Sul: A ovelha de corte do futuro (Comunicado Técnico 111)",
+        "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1174931/1/COT-111.pdf"
+      }
+    ],
+    "foto": {
+      "arquivo": "/assets/blog/ovelha-que-perde-la-sozinha.jpg",
+      "autor": "Cgoodwin",
+      "licenca": "CC BY-SA 3.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Merino_ewes_%26_lambs.JPG"
+    }
   }
 ]
