@@ -482,5 +482,33 @@
       "licenca": "CC BY-SA 3.0",
       "origem": "https://commons.wikimedia.org/wiki/File:Merino_ewes_%26_lambs.JPG"
     }
+  },
+  {
+    "slug": "gestacao-da-ovelha-quantos-dias-e-diagnostico",
+    "data": "2026-12-04",
+    "tipo": "guia",
+    "titulo": "Gestação da ovelha: quantos dias dura e como confirmar",
+    "descricao": "A ovelha fica prenha cerca de 150 dias. Veja como calcular a data do parto, confirmar a prenhez e cuidar da mãe no fim da gestação.",
+    "palavraChave": "gestação da ovelha quantos dias",
+    "fontes": [
+      {
+        "titulo": "Embrapa Semiárido: Manejo Reprodutivo de Caprinos e Ovinos em Regiões Tropicais (Documentos 290)",
+        "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1116433/1/ManejoReprodutivodeCaprinoseOvinosemRegioesTropicais2019.pdf"
+      },
+      {
+        "titulo": "Embrapa: Aspectos relevantes sobre a produção de ovinos",
+        "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/595429/1/Aspectos-relevantes-sobre-a-producao-de-ovinos.pdf"
+      },
+      {
+        "titulo": "Embrapa Recursos Genéticos e Biotecnologia: Vascularização luteal e diagnóstico de gestação precoce em ovinos (Comunicado Técnico 207)",
+        "url": "https://ainfo.cnptia.embrapa.br/digital/bitstream/item/214005/1/comunicao-207-Bianca3.pdf"
+      }
+    ],
+    "foto": {
+      "arquivo": "/assets/blog/gestacao-da-ovelha-quantos-dias-e-diagnostico.jpg",
+      "autor": "Carly & Art from Washington, DC",
+      "licenca": "CC BY-SA 2.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:St._Croix_Ewe_Pregnant,_SC.jpg"
+    }
   }
 ]
