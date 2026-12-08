@@ -510,5 +510,29 @@
       "licenca": "CC BY-SA 2.0",
       "origem": "https://commons.wikimedia.org/wiki/File:St._Croix_Ewe_Pregnant,_SC.jpg"
     }
+  },
+  {
+    "slug": "quantas-ovelhas-um-carneiro-cobre-como-escolher",
+    "data": "2026-12-08",
+    "tipo": "guia",
+    "titulo": "Quantas ovelhas um carneiro cobre? Proporção e como escolher",
+    "descricao": "Na monta livre é 1 carneiro para 25 ou 30 ovelhas; em outros métodos, bem mais. Veja a conta da Embrapa e como escolher o reprodutor.",
+    "palavraChave": "quantas ovelhas por carneiro",
+    "fontes": [
+      {
+        "titulo": "Embrapa Tabuleiros Costeiros: Métodos racionais de acasalamento natural de ovinos",
+        "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1014550/1/Metodosracionaisdeacasalamento.pdf"
+      },
+      {
+        "titulo": "Embrapa Agropecuária Oeste: Guia Prático para Seleção Visual de Matrizes e Carneiros (Documentos 117)",
+        "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/966388/1/DOC2013117.pdf"
+      }
+    ],
+    "foto": {
+      "arquivo": "/assets/blog/quantas-ovelhas-um-carneiro-cobre-como-escolher.jpg",
+      "autor": "Fermion",
+      "licenca": "CC0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Ram_closeup.jpg"
+    }
   }
 ]
