@@ -448,7 +448,7 @@
         "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/51861/1/Recomendacoes-Tecnicas-Criacao-Ovinos-Cir-17-1997.pdf"
       },
       {
-        "titulo": "Embrapa: Aspectos relevantes sobre a produção de ovinos (Rodrigues e Torres)",
+        "titulo": "Rodrigues e Torres (repositório Embrapa): Aspectos relevantes sobre a produção de ovinos (Rodrigues e Torres)",
         "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/595429/1/Aspectos-relevantes-sobre-a-producao-de-ovinos.pdf"
       }
     ],
@@ -496,7 +496,7 @@
         "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1116433/1/ManejoReprodutivodeCaprinoseOvinosemRegioesTropicais2019.pdf"
       },
       {
-        "titulo": "Embrapa: Aspectos relevantes sobre a produção de ovinos",
+        "titulo": "Rodrigues e Torres (repositório Embrapa): Aspectos relevantes sobre a produção de ovinos",
         "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/595429/1/Aspectos-relevantes-sobre-a-producao-de-ovinos.pdf"
       },
       {
@@ -533,6 +533,34 @@
       "autor": "Fermion",
       "licenca": "CC0",
       "origem": "https://commons.wikimedia.org/wiki/File:Ram_closeup.jpg"
+    }
+  },
+  {
+    "slug": "castracao-de-cordeiros-precisa-castrar",
+    "data": "2026-12-11",
+    "tipo": "guia",
+    "titulo": "Castração de cordeiros: precisa castrar? O que a pesquisa mostra",
+    "descricao": "Castrar ou deixar inteiro? Veja o que pesquisas da Embrapa e da UEL mostram sobre peso, carcaça, carne e os métodos de castração.",
+    "palavraChave": "castração de cordeiros",
+    "fontes": [
+      {
+        "titulo": "Rodrigues e Torres (repositório Embrapa): Aspectos relevantes sobre a produção de ovinos",
+        "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/595429/1/Aspectos-relevantes-sobre-a-producao-de-ovinos.pdf"
+      },
+      {
+        "titulo": "Revista Brasileira de Ciências Veterinárias (UEL): Componentes do peso vivo em cordeiros inteiros ou submetidos a diferentes métodos de castração",
+        "url": "https://periodicos.uff.br/rbcv/article/download/7203/pdf/31194"
+      },
+      {
+        "titulo": "Embrapa Gado de Corte: Influência da castração de borregos sobre a qualidade da carne ovina",
+        "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/534569/1/AACInfluenciadacastracaodeborregossobreaqualidadedacarneovina.pdf"
+      }
+    ],
+    "foto": {
+      "arquivo": "/assets/blog/castracao-de-cordeiros-precisa-castrar.jpg",
+      "autor": "Jon Sullivan",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Lambs_sheep.jpg"
     }
   }
 ]
