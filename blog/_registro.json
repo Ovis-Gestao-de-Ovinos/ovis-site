@@ -562,5 +562,29 @@
       "licenca": "Public domain",
       "origem": "https://commons.wikimedia.org/wiki/File:Lambs_sheep.jpg"
     }
+  },
+  {
+    "slug": "flushing-ovelhas-o-que-e-quando-fazer",
+    "data": "2026-12-15",
+    "tipo": "guia",
+    "titulo": "Flushing em ovelhas: o que é e quando começar antes da monta",
+    "descricao": "Entenda o que é flushing, quando começar antes da estação de monta e o que um teste da Embrapa mostrou em ovelhas deslanadas.",
+    "palavraChave": "flushing ovelhas",
+    "fontes": [
+      {
+        "titulo": "Embrapa Caprinos e Ovinos (Bomfim et al.): Papel da nutrição sobre a reprodução ovina",
+        "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1009129/1/CNPC2014Papel.pdf"
+      },
+      {
+        "titulo": "Embrapa Caprinos e Ovinos (Sousa et al.): Desempenho produtivo de ovelhas deslanadas submetidas ao flushing de ácidos graxos",
+        "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/975291/1/aacDesempenhoprodutivodeovelhasdeslanadassubmetidasaoflushing.pdf"
+      }
+    ],
+    "foto": {
+      "arquivo": "/assets/blog/flushing-ovelhas-o-que-e-quando-fazer.jpg",
+      "autor": "Mat Fascione",
+      "licenca": "CC BY-SA 2.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Ewes_and_lambs_-_geograph.org.uk_-_3415232.jpg"
+    }
   }
 ]
