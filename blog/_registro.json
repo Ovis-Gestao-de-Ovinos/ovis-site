@@ -586,5 +586,33 @@
       "licenca": "CC BY-SA 2.0",
       "origem": "https://commons.wikimedia.org/wiki/File:Ewes_and_lambs_-_geograph.org.uk_-_3415232.jpg"
     }
+  },
+  {
+    "slug": "ovelhas-reconhecem-rostos-memoria",
+    "data": "2026-12-18",
+    "tipo": "curiosidade",
+    "titulo": "Ovelhas reconhecem rostos? O que os estudos mostram",
+    "descricao": "Ovelhas podem guardar alguns rostos por até dois anos e reconhecem fotos de pessoas. Veja o que dizem os estudos de Cambridge.",
+    "palavraChave": "ovelhas reconhecem rostos",
+    "fontes": [
+      {
+        "titulo": "Scientific American: Study Shows Sheep Have Keen Memory for Faces",
+        "url": "https://www.scientificamerican.com/article/study-shows-sheep-have-ke/"
+      },
+      {
+        "titulo": "ABC News: Study: Sheep Recognize Other Sheep, Even People",
+        "url": "https://abcnews.com/m/story?id=98209"
+      },
+      {
+        "titulo": "Diário de Notícias: Ovelhas conseguem reconhecer os rostos de celebridades, diz estudo da Universidade de Cambridge",
+        "url": "https://www.dn.pt/arquivo/diario-de-noticias/ovelhas-conseguem-reconhecer-os-rostos-de-celebridades-diz-estudo-da-universidade-de-cambridge-8903455.html"
+      }
+    ],
+    "foto": {
+      "arquivo": "/assets/blog/ovelhas-reconhecem-rostos-memoria.jpg",
+      "autor": "Collins, Tudor Washington, 1898-1970, photographer",
+      "licenca": "CC BY 4.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Close_up_portrait_of_a_sheep%27s_face_(AM_77501-1).jpg"
+    }
   }
 ]
