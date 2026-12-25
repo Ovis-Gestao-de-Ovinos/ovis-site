@@ -614,5 +614,33 @@
       "licenca": "CC BY 4.0",
       "origem": "https://commons.wikimedia.org/wiki/File:Close_up_portrait_of_a_sheep%27s_face_(AM_77501-1).jpg"
     }
+  },
+  {
+    "slug": "idade-do-ovino-pelos-dentes",
+    "data": "2026-12-25",
+    "tipo": "guia",
+    "titulo": "Idade do ovino pelos dentes: tabela de trocas e boca cheia",
+    "descricao": "Veja como estimar a idade de ovinos pelos dentes: quando trocam as pinças, os médios e os cantos, o que é boca cheia e como usar na compra.",
+    "palavraChave": "idade do ovino pelos dentes",
+    "fontes": [
+      {
+        "titulo": "Embrapa Roraima: Criação de Ovinos, determinação da idade por meio da dentição (Folder 03, 2008)",
+        "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/695145/1/CRIACAO-OVINOS-DETERM-IDADE-RR-DEZ-08-convertido.pdf"
+      },
+      {
+        "titulo": "Embrapa Pecuária Sul: Ovinos, o produtor pergunta, a Embrapa responde (500 Perguntas 500 Respostas)",
+        "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/99735/1/500perguntasovinos.pdf"
+      },
+      {
+        "titulo": "Embrapa Agropecuária Oeste: Guia Prático para Seleção Visual de Matrizes e Carneiros (Documentos 117, 2013)",
+        "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/966388/1/DOC2013117.pdf"
+      }
+    ],
+    "foto": {
+      "arquivo": "/assets/blog/idade-do-ovino-pelos-dentes.jpg",
+      "autor": "4028mdk09",
+      "licenca": "CC BY-SA 3.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Z%C3%A4hne_eines_wiederk%C3%A4uenden_Merinoschafs_April_2014.JPG"
+    }
   }
 ]
