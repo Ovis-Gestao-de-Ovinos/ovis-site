@@ -642,5 +642,23 @@
       "licenca": "CC BY-SA 3.0",
       "origem": "https://commons.wikimedia.org/wiki/File:Z%C3%A4hne_eines_wiederk%C3%A4uenden_Merinoschafs_April_2014.JPG"
     }
+  },
+  {
+    "slug": "creep-feeding-cordeiros-o-que-e-como-fazer",
+    "data": "2026-12-29",
+    "tipo": "guia",
+    "titulo": "Creep feeding para cordeiros: o que é e como montar",
+    "descricao": "Veja o que é creep feeding, quando começar, como montar o cocho, qual ração usar e o que a Embrapa mediu em cordeiros Morada Nova.",
+    "palavraChave": "creep feeding cordeiros",
+    "fontes": [
+      {
+        "titulo": "Embrapa: Estratégias para a alimentação de pequenos ruminantes no semiárido brasileiro (folder)",
+        "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/928471/1/FolderEstrategias.pdf"
+      },
+      {
+        "titulo": "Embrapa Caprinos e Ovinos: Desempenho e características quantitativas das carcaças de ovinos Morada Nova (Comunicado Técnico 169)",
+        "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1088170/1/COT169.pdf"
+      }
+    ]
   }
 ]
