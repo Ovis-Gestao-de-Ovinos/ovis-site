@@ -660,5 +660,29 @@
         "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1088170/1/COT169.pdf"
       }
     ]
+  },
+  {
+    "slug": "aleitamento-artificial-de-cordeiros-como-fazer",
+    "data": "2027-01-01",
+    "tipo": "guia",
+    "titulo": "Aleitamento artificial de cordeiros: como fazer",
+    "descricao": "Veja quando separar o cordeiro da mãe, o valor do colostro, que leite usar, se frio ou morno, e como economizar e desmamar mais cedo.",
+    "palavraChave": "aleitamento artificial de cordeiros",
+    "fontes": [
+      {
+        "titulo": "Sá e Sá, O Berro nº 64 (biblioteca da Embrapa): Aleitamento de Cordeiros",
+        "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/153513/1/OBerron64p.34402004.pdf"
+      },
+      {
+        "titulo": "Nordeste Rural (citando Embrapa Pecuária Sudeste): Cordeiros podem ser alimentados artificialmente através de um suporte de aleitamento",
+        "url": "https://tecnologias1.cppse.embrapa.br/gecampe-file/clipping/7293_2020-08-10%20-%20Cordeiros%20podem%20ser%20alimentados%20artificialmente%20atraves%20de%20um%20suporte%20de%20aleitamento.pdf"
+      }
+    ],
+    "foto": {
+      "arquivo": "/assets/blog/aleitamento-artificial-de-cordeiros-como-fazer.jpg",
+      "autor": "Andrei Niemimäki from Turku, Finland",
+      "licenca": "CC BY-SA 2.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Feeding_black_lamb.jpg"
+    }
   }
 ]
